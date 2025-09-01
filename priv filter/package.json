@@ -1,0 +1,9 @@
+{
+  "name": "perplexity-backend",
+  "version": "1.0.0",
+  "main": "backend/index.js",
+  "scripts": {
+    "start": "node backend/index.js"
+  },
+  "dependencies": {}
+}
